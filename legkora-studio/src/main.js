@@ -81,26 +81,6 @@ function loadExtensions() {
   }
 }
 
-// Beispiel-Erweiterung (KI-Assistent) beim ersten Start installieren
-function ensureExampleExtension() {
-  const src = path.join(__dirname, "..", "extensions", "ai-assistant");
-  const dst = path.join(EXT_ROOT, "ai-assistant");
-  if (!fs.existsSync(src) || fs.existsSync(dst)) return;
-  try {
-    // fs.cpSync funktioniert nicht mit app.asar → Dateien einzeln kopieren
-    fs.mkdirSync(dst, { recursive: true });
-    for (const f of fs.readdirSync(src)) {
-      const s = path.join(src, f);
-      if (fs.statSync(s).isFile()) {
-        fs.writeFileSync(path.join(dst, f), fs.readFileSync(s));
-      }
-    }
-    console.log("[Legkora] Beispiel-Erweiterung ai-assistant installiert");
-  } catch (e) {
-    console.error("[Legkora] Example-Extension fehlgeschlagen:", e);
-  }
-}
-
 ipcMain.handle("extensions:list", () => listExtensions());
 
 ipcMain.handle("extensions:rendererScripts", () => {
@@ -728,7 +708,6 @@ if (!gotLock) {
 
   app.whenReady().then(() => {
     ensureRoots();
-    ensureExampleExtension();
     loadExtensions();
     createWindow();
     setupUpdater();
