@@ -2,13 +2,16 @@
 
 ## 1.0.0
 
-- Erste Veröffentlichung
-- Projekt-Ordner unter `%USERPROFILE%\Legkora Studio\projects\`
-- Blockly-Skript-Editor (40 Blöcke)
-- 16×16 Pixel-Editor für Item-, Block-Texturen und Mod-Icon
-- Export als `.legkora`-Datei (Texturen Base64 eingebettet)
-- Import von `.legkora`-Dateien
-- Validator nach Loader 7.14
-- Deutsch/Englisch umschaltbar
-- Automatische Backups (max. 20 pro Projekt)
-- Datei-Assoziation für `.legkora`
+- First release
+- Project folder at `%USERPROFILE%\Legkora Studio\projects\`
+- Blockly script editor (40 blocks)
+- 16x16 pixel editor for item, block textures and mod icon
+- Export as `.legkora` file (textures embedded as base64)
+- Import of `.legkora` files
+- Validator matching loader rules
+- German/English switchable (default: English)
+- Automatic backups (max. 20 per project)
+- File association for `.legkora`
+- Extension system (install extensions as ZIP)
+- Unsaved changes warning on close
+- Dark mode
