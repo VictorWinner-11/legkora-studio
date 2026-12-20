@@ -8,6 +8,7 @@ even if you cannot code in Java.
 - **Legkora Studio (Windows):** https://github.com/VictorWinner-11/legkora-studio/releases/tag/v1.0.0
 - **Loader mod:** `legkora-1.0.0.jar` (same release)
 - **CurseForge:** https://www.curseforge.com/minecraft/mc-mods/legkora
+- **Modrinth:** https://modrinth.com/mod/legkora (not approved yet)
 
 ## What it can do
 

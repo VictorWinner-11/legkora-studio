@@ -27,6 +27,11 @@ npm run build      # Windows installer: build/Legkora Studio-Setup-x.y.z.exe
 
 Requires Node 20+.
 
+## Links
+
+- Modrinth (not approved yet): https://modrinth.com/mod/legkora
+- CurseForge: https://www.curseforge.com/minecraft/mc-mods/legkora
+
 ## License
 
 MIT - see [LICENSE](LICENSE).
