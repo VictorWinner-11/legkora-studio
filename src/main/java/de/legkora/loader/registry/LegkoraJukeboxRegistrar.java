@@ -17,7 +17,7 @@ import java.util.List;
  * Registriert die Jukebox-Songs der Musik-Disk-Items in der JUKEBOX_SONG-Registry
  * des laufenden Servers. Das muss nach dem Weltladen geschehen (die Registry ist
  * ein Datenpack-Registry), aber vor dem ersten Spieler-Login, damit die Songs
- * zum Client synchronisiert werden – sonst bleibt der Plattenspieler stumm.
+ * zum Client synchronisiert werden - sonst bleibt der Plattenspieler stumm.
  */
 public final class LegkoraJukeboxRegistrar {
 

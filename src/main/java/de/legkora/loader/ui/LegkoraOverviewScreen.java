@@ -13,12 +13,12 @@ import java.util.List;
 import java.util.Locale;
 
 /**
- * Übersicht der Legkora-Verwaltung im Hauptmenü – im Stil des Fabric Mod Menu:
+ * Übersicht der Legkora-Verwaltung im Hauptmenü - im Stil des Fabric Mod Menu:
  * Titel oben links, Reload/Ordner oben rechts, Suchfeld, Mod-Liste in einem Panel
  * (Icon-Avatar, Name weiß, „von <Autor> · Aktiv/Inaktiv" grau darunter), unten „Zurück".
  *
  * <p>MC 26.4: Screens zeichnen über {@link #extractRenderState(GuiGraphicsExtractor)};
- * Farben sind ARGB – Weiß muss als {@code 0xFFFFFFFF} (mit Alpha) gezeichnet werden,
+ * Farben sind ARGB - Weiß muss als {@code 0xFFFFFFFF} (mit Alpha) gezeichnet werden,
  * sonst ist es unsichtbar. Icons ohne GPU-Texturen als farbiger Buchstaben-Avatar.</p>
  */
 public class LegkoraOverviewScreen extends Screen {
@@ -130,7 +130,7 @@ public class LegkoraOverviewScreen extends Screen {
     @Override
     public void extractRenderState(GuiGraphicsExtractor g) {
         super.extractRenderState(g);
-        // Titel oben links (weiß MIT Alpha – sonst unsichtbar)
+        // Titel oben links (weiß MIT Alpha - sonst unsichtbar)
         g.text(this.font, this.title, 8, 10, COL_TEXT, true);
 
         int listTop = listTop();
@@ -275,7 +275,7 @@ public class LegkoraOverviewScreen extends Screen {
             } else {
                 pb = new ProcessBuilder("xdg-open", path);
             }
-            // explorer.exe liefert oft Exit-Code != 0 auch bei Erfolg – bewusst ignorieren
+            // explorer.exe liefert oft Exit-Code != 0 auch bei Erfolg - bewusst ignorieren
             pb.start();
         } catch (Exception e) {
             Legkora.LOGGER.warn("[Legkora] Ordner konnte nicht geöffnet werden: {}", dir, e);

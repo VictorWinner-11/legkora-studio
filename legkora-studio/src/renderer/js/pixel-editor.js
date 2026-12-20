@@ -1,4 +1,4 @@
-/* Legkora Studio – 16×16 Pixel-Editor für Minecraft-Texturen */
+/* Legkora Studio - 16×16 Pixel-Editor für Minecraft-Texturen */
 
 const PixelEditor = {
   size: 16,

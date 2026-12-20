@@ -25,7 +25,7 @@ import java.util.List;
  *       Mod Menu …), reiht sich der Button in diese Reihe ein (rechts außen) und die
  *       gesamte Reihe wird gemeinsam zentriert.</li>
  *   <li>Gibt es keine Icon-Reihe, wird der Button rechts neben den untersten normalen
- *       Menü-Button gesetzt – garantiert ohne Überlappung.</li>
+ *       Menü-Button gesetzt - garantiert ohne Überlappung.</li>
  * </ol>
  *
  * <p>MC 26.4: {@code addRenderableWidget} ist protected → Buttons über Fabric
@@ -40,7 +40,7 @@ public class LegkoraClient implements ClientModInitializer {
     @Override
     public void onInitializeClient() {
         // Dynamisches Ressourcenpaket (Texturen der Items/Blöcke) anhängen.
-        // Läuft während des Minecraft-Konstruktors vor dem ersten Resource-Reload –
+        // Läuft während des Minecraft-Konstruktors vor dem ersten Resource-Reload -
         // wenn das Repository noch nicht existiert, wird es beim Client-Start nachgezogen.
         try {
             var mc = net.minecraft.client.Minecraft.getInstance();
@@ -48,7 +48,7 @@ public class LegkoraClient implements ClientModInitializer {
                 de.legkora.loader.registry.LegkoraDynamicResources.attachTo(mc.getResourcePackRepository());
             }
         } catch (Throwable t) {
-            Legkora.LOGGER.warn("[Legkora] Pack-Repository noch nicht verfügbar – hänge beim Client-Start an", t);
+            Legkora.LOGGER.warn("[Legkora] Pack-Repository noch nicht verfügbar - hänge beim Client-Start an", t);
         }
         net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientLifecycleEvents.CLIENT_STARTED.register(client -> {
             if (!de.legkora.loader.registry.LegkoraDynamicResources.attachTo(client.getResourcePackRepository())) {

@@ -1,4 +1,4 @@
-/* Legkora Studio – Walker: Blockly → Legkora-JSON */
+/* Legkora Studio - Walker: Blockly → Legkora-JSON */
 
 const LegkoraWalker = {
   // Aktionen → { type: "action", action: <name>, params: {...} }

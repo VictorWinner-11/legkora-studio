@@ -22,7 +22,7 @@ import java.util.stream.Collectors;
  * (früher {@code ConfigEntry}); {@code startDoubleSlider} wurde durch
  * {@code startDoubleField} + {@code setMin}/{@code setMax} ersetzt; Choices laufen
  * über {@code startStringDropdownMenu} + {@code setSelections}; {@code setMaxLength}
- * existiert nicht mehr – String-Längen werden beim Speichern geklemmt.</p>
+ * existiert nicht mehr - String-Längen werden beim Speichern geklemmt.</p>
  */
 public final class ClothConfigTranslator {
 
@@ -32,7 +32,7 @@ public final class ClothConfigTranslator {
     public static Screen build(Screen parent, LegkoraModEntry entry) {
         ConfigBuilder builder = ConfigBuilder.create()
                 .setParentScreen(parent)
-                .setTitle(Component.literal(entry.name() + " – Einstellungen"));
+                .setTitle(Component.literal(entry.name() + " - Einstellungen"));
         ConfigCategory category = builder.getOrCreateCategory(Component.literal(entry.name()));
         ConfigEntryBuilder eb = builder.entryBuilder();
         Map<String, Object> values = new HashMap<>(entry.loadConfigValues());

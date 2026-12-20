@@ -1,4 +1,4 @@
-﻿/* Legkora Studio – Formulare für Items, Blöcke, Rezepte, Config, Metadaten */
+﻿/* Legkora Studio - Formulare für Items, Blöcke, Rezepte, Config, Metadaten */
 
 // Schwarz-weißes SVG: Vergrößerungssuche (Vanilla-Item wählen)
 const ICONS_VANILLA = '<svg width="14" height="14" viewBox="0 0 16 16"><circle cx="7" cy="7" r="4.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10.5 10.5L14 14" stroke="currentColor" stroke-width="1.5"/></svg>';
@@ -311,7 +311,7 @@ const Forms = {
         : (e.project === AppState.currentProject ? "own" : "other");
     }
     let filter = "all";
-    let thumbSize = 32; // Zoom: 16–96 px
+    let thumbSize = 32; // Zoom: 16-96 px
     let overlay = document.getElementById("item-search");
     if (overlay) overlay.remove();
     overlay = document.createElement("div");

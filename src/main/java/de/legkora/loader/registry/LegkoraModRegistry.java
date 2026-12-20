@@ -167,7 +167,7 @@ public final class LegkoraModRegistry {
             // Leere Liste = alle aktiv
             enabledCache = set.isEmpty() ? null : set;
         } catch (Exception e) {
-            Legkora.LOGGER.warn("[Legkora] enabled.json konnte nicht gelesen werden – alle Mods aktiv", e);
+            Legkora.LOGGER.warn("[Legkora] enabled.json konnte nicht gelesen werden - alle Mods aktiv", e);
             enabledCache = null;
         }
         return enabledCache;

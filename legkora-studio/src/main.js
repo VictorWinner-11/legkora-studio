@@ -197,7 +197,7 @@ function createWindow() {
     }
   });
 
-  // Keine native Menüleiste – alle Funktionen sitzen in der Werkzeugleiste
+  // Keine native Menüleiste - alle Funktionen sitzen in der Werkzeugleiste
   // der App. Tastenkürzel werden unten per before-input-event behalten.
   Menu.setApplicationMenu(null);
   bindAccelerators(mainWindow);
@@ -527,7 +527,7 @@ async function pickSoundImpl(projectName) {
     // Bereits OGG: direkt kopieren
     fs.copyFileSync(src, dest);
   } else {
-    // In OGG (Vorbis) umwandeln – Minecraft-kompatibel
+    // In OGG (Vorbis) umwandeln - Minecraft-kompatibel
     const proc = spawn(ffmpegPath, ["-y", "-i", src, "-vn", "-acodec", "libvorbis", "-qscale:a", "6", dest], {
       windowsHide: true,
     });

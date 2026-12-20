@@ -55,7 +55,7 @@ public final class ScriptRunner {
                 }
                 JsonElement el = body.get(i);
                 if (!el.isJsonObject()) {
-                    LOGGER.warn("[Legkora:{}] Block #{} ist kein Objekt – übersprungen", ctx.entry.id(), i);
+                    LOGGER.warn("[Legkora:{}] Block #{} ist kein Objekt - übersprungen", ctx.entry.id(), i);
                     continue;
                 }
                 JsonObject block = el.getAsJsonObject();

@@ -1,4 +1,4 @@
-/* Legkora Studio – Validator (Regeln analog Legkora-Loader 7.14) */
+/* Legkora Studio - Validator (Regeln analog Legkora-Loader 7.14) */
 
 
 // Unterstuetzt beide Rezept-Formate (Flat-String oder Objekt {item,count})

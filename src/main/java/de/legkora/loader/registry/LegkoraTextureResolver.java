@@ -11,7 +11,7 @@ import java.nio.file.Path;
 import java.util.Base64;
 
 /**
- * Löst Texturangaben auf – polymorph laut Spezifikation:
+ * Löst Texturangaben auf - polymorph laut Spezifikation:
  * <ul>
  *   <li>{@code data:image/png;base64,...} → exportierte .legkora (Base64)</li>
  *   <li>{@code textures/items/zauberstab.png} → relative Dateireferenz (Quell-Format)</li>

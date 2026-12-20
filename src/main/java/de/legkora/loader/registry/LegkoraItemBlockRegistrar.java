@@ -33,7 +33,7 @@ import java.util.Map;
  * Registriert einen <b>festen Pool</b> generischer Items/Blöcke für alle .legkora-Mods.
  *
  * <p>MC 26.4 (intrusive Holder): Die Registry-ID muss <b>auf den Properties</b> gesetzt
- * werden ({@code setId(ResourceKey)}), bevor das Item/Block-Objekt konstruiert wird –
+ * werden ({@code setId(ResourceKey)}), bevor das Item/Block-Objekt konstruiert wird -
  * sonst bricht der Registry-Freeze mit „Some intrusive holders were not registered" ab.
  * Registriert wird per {@code Registry.register(registry, resourceKey, value)}.
  * Pro Block wird zusätzlich ein {@link BlockItem} registriert.
@@ -42,7 +42,7 @@ import java.util.Map;
  * ({@code legkora:tab_<modId>}) mit allen Items/BlockItems der Mod angelegt.
  *
  * <p>Problem: Minecraft friert die Registries beim Start ein. Eigene Items/Blöcke müssen
- * daher vor dem Freeze registriert werden – {@link #registerPool(LegkoraModRegistry)} wird
+ * daher vor dem Freeze registriert werden - {@link #registerPool(LegkoraModRegistry)} wird
  * in {@code LegkoraMod.onInitialize()} aufgerufen (nach dem Laden aller .legkora-Dateien,
  * unabhängig von enabled.json). Neue Items/Blöcke in später hinzugefügten .legkora-Dateien
  * erfordern einen Spielneustart (Reload lädt nur Skripte/Config neu).
@@ -241,7 +241,7 @@ public final class LegkoraItemBlockRegistrar {
 
             List<Item> items = List.copyOf(modItems);
 
-            // WICHTIG: ItemStacks nicht schon bei der Mod-Init erzeugen – die
+            // WICHTIG: ItemStacks nicht schon bei der Mod-Init erzeugen - die
             // Item-Components sind zu diesem Zeitpunkt noch nicht gebunden
             // ("Components not bound yet"). Erst lazily im Lambda (Spielstart/Anzeige).
             CreativeModeTab tab = CreativeModeTab.builder(CreativeModeTab.Row.TOP, 0)
@@ -276,7 +276,7 @@ public final class LegkoraItemBlockRegistrar {
         boolean newEntries = REGISTERED_ITEMS.size() > beforeItems
                 || REGISTERED_BLOCKS.size() > beforeBlocks;
         if (newEntries) {
-            Legkora.LOGGER.warn("[Legkora] Neue Items/Blöcke nach dem Spielstart gefunden – " +
+            Legkora.LOGGER.warn("[Legkora] Neue Items/Blöcke nach dem Spielstart gefunden - " +
                     "diese benötigen einen Spiel-Neustart (Registry ist eingefroren).");
         }
         return newEntries;

@@ -263,7 +263,7 @@ public final class LegkoraValidator {
     private static void validateBody(JsonArray body, Set<String> configKeys, Set<String> variableNames,
                                      List<Issue> issues, String path, int depth) {
         if (depth > 32) {
-            issues.add(new Issue(Issue.Severity.WARNING, path, "Verschachtelung tiefer als 32 – wird zur Laufzeit abgebrochen"));
+            issues.add(new Issue(Issue.Severity.WARNING, path, "Verschachtelung tiefer als 32 - wird zur Laufzeit abgebrochen"));
             return;
         }
         int index = 0;

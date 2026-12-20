@@ -1,4 +1,4 @@
-/* Legkora Studio – App-Hauptlogik */
+/* Legkora Studio - App-Hauptlogik */
 
 const AppState = {
   data: {

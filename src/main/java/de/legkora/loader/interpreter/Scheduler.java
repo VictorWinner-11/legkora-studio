@@ -30,7 +30,7 @@ public final class Scheduler {
      */
     public static void schedule(ExecutionContext ctx, JsonArray body, int index, int ticks) {
         if (pending.size() >= MAX_PENDING) {
-            Legkora.LOGGER.warn("[Legkora:{}] Scheduler voll ({} offene Fortsetzungen) – wait verworfen",
+            Legkora.LOGGER.warn("[Legkora:{}] Scheduler voll ({} offene Fortsetzungen) - wait verworfen",
                     ctx.entry.id(), pending.size());
             return;
         }

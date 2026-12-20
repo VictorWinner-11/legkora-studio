@@ -1,4 +1,4 @@
-/* Legkora Studio – Blockly-Blockdefinitionen */
+/* Legkora Studio - Blockly-Blockdefinitionen */
 
 const COLOR_TRIGGER = 120;
 const COLOR_ACTION = 20;

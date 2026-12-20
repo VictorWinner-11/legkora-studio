@@ -219,7 +219,7 @@ public final class EventDispatcher {
                 return InteractionResult.PASS;
             }
             ItemStack stack = spe.getItemInHand(hand);
-            // Nur die Mods feuern, zu deren eigenem Item der Gegenstand gehört –
+            // Nur die Mods feuern, zu deren eigenem Item der Gegenstand gehört -
             // sonst bekommen alle Mods den onItemUse-Trigger (auch bei Vanilla-Items).
             if (!(stack.getItem() instanceof de.legkora.loader.registry.LegkoraGenericItem gi)) {
                 return InteractionResult.PASS;

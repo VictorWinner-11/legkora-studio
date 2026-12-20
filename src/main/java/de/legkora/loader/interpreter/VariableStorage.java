@@ -23,7 +23,7 @@ import java.util.UUID;
  *   <li>{@code player} → {@code perPlayer[modId][uuid][name]}</li>
  *   <li>{@code global} → {@code global[modId][name]} (auch für {@code null}-Spieler)</li>
  * </ul>
- * Persistenz: {@code legkora/variables/<modId>.json} –
+ * Persistenz: {@code legkora/variables/<modId>.json} -
  * {@code {"global": {"counter": 5}, "players": {"<uuid>": {"punkte": 10}}}}
  */
 public final class VariableStorage {

@@ -3,7 +3,7 @@
   "id": "legkora",
   "version": "${version}",
   "name": "Legkora",
-  "description": "Visual mod builder – runs .legkora files at runtime. Create items, blocks, recipes and event scripts without writing Java code.",
+  "description": "Visual mod builder - runs .legkora files at runtime. Create items, blocks, recipes and event scripts without writing Java code.",
   "authors": ["VictorWinner"],
   "contact": {
     "homepage": "https://modrinth.com/user/VictorWinner",

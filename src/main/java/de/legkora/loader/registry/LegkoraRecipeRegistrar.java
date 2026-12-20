@@ -36,7 +36,7 @@ import java.util.Map;
  * indem die Rezept-Map des {@link RecipeManager} per Reflection ergänzt wird.
  *
  * <p>Scheitert die Injektion (z. B. wegen obfuskierter Feldnamen in Produktion), wird
- * das einmalig geloggt und die Rezepte der betreffenden Mods sind einfach nicht verfügbar –
+ * das einmalig geloggt und die Rezepte der betreffenden Mods sind einfach nicht verfügbar -
  * der Rest des Mods funktioniert unbeeinträchtigt.
  */
 public final class LegkoraRecipeRegistrar {
@@ -229,7 +229,7 @@ public final class LegkoraRecipeRegistrar {
     /**
      * MC 26.4: Der RecipeManager hält die Rezepte in einem {@code RecipeMap}-Objekt
      * (Feld „recipes") mit {@code byType}-Multimap und {@code byKey}-Map. Beide werden
-     * ergänzt – Crafting fragt über {@code byType} ab.
+     * ergänzt - Crafting fragt über {@code byType} ab.
      */
     private static boolean inject(RecipeManager manager, RecipeHolder<?> holder) {
         try {
@@ -240,7 +240,7 @@ public final class LegkoraRecipeRegistrar {
                 logInjectionFailure("recipes ist kein RecipeMap");
                 return false;
             }
-            // MC 26.4: RecipeMap enthält ImmutableMultimap/ImmutableMap – anlegen geht
+            // MC 26.4: RecipeMap enthält ImmutableMultimap/ImmutableMap - anlegen geht
             // nicht. Deshalb: veränderliche Kopien erzeugen, alten Inhalt übernehmen,
             // Rezept ergänzen und Felder zurückschreiben.
             Field byTypeF = RecipeMap.class.getDeclaredField("byType");
