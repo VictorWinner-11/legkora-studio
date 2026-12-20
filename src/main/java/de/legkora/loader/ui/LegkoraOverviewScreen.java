@@ -182,7 +182,7 @@ public class LegkoraOverviewScreen extends Screen {
 
             if (row.failed()) {
                 g.fill(x0 + 2, y + 2, x0 + 5, y + ROW_HEIGHT - 4, 0xFFCC3333);
-                g.text(this.font, "⚠ " + row.name(), x0 + 12, y + 4, COL_TEXT_FAIL, false);
+                g.text(this.font, "! " + row.name(), x0 + 12, y + 4, COL_TEXT_FAIL, false);
                 String reason = row.failReason() == null ? "" : row.failReason();
                 if (reason.length() > 60) {
                     reason = reason.substring(0, 60) + "…";

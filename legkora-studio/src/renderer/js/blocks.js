@@ -65,7 +65,7 @@ const LegkoraBlocks = {
     // Sound-Auswahl: Vanilla-Sounds + eigene Disk-Sounds des Projekts + frei
     const soundOptions = () => {
       const own = (window.AppState?.data?.sounds || [])
-        .map(s => ["🎵 " + s.id, "custom:" + s.id]);
+        .map(s => ["" + s.id, "custom:" + s.id]);
       return [
         ["note pling", "block.note_block.pling"],
         ["note harp", "block.note_block.harp"],
