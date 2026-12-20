@@ -1,0 +1,16 @@
+# Build-Outpute
+build/
+.gradle/
+out/
+dist/
+
+# Studio
+legkora-studio/build/
+legkora-studio/node_modules/
+legkora-studio/dist/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

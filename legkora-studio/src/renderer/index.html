@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:;">
+  <title>Legkora Studio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ============================================================ Toolbar -->
+  <header id="toolbar">
+    <div id="toolbar-brand">Legkora Studio</div>
+    <button id="tb-new" data-i18n="toolbar.new"></button>
+    <button id="tb-open" data-i18n="toolbar.open"></button>
+    <button id="tb-save" data-i18n="toolbar.save"></button>
+    <button id="tb-export" data-i18n="toolbar.export"></button>
+    <button id="tb-validate" data-i18n="toolbar.validate"></button>
+    <button id="tb-extensions">Extensions</button>
+    <div id="toolbar-spacer"></div>
+    <span id="toolbar-project"></span>
+    <button id="theme-toggle" title="Dark Mode"><svg width="14" height="14" viewBox="0 0 16 16"><path d="M13.5 9.5A6 6 0 1 1 6.5 2.5a5 5 0 0 0 7 7z" fill="currentColor"/></svg></button>
+    <svg width="14" height="14" viewBox="0 0 16 16" style="vertical-align:-2px" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><ellipse cx="8" cy="8" rx="2.6" ry="6" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M2 8h12" stroke="currentColor" stroke-width="1.2"/></svg>
+    <select id="language-select" title="Language">
+      <option value="de">Deutsch</option>
+      <option value="en">English</option>
+    </select>
+  </header>
+
+  <div id="main">
+    <!-- ========================================================= Sidebar -->
+    <aside id="sidebar">
+      <h2 data-i18n="sidebar.projects"></h2>
+      <button id="sb-new" data-i18n="sidebar.new_project"></button>
+      <button id="sb-import" data-i18n="sidebar.import"></button>
+      <button id="sb-open-folder" data-i18n="sidebar.open_folder"></button>
+      <ul id="project-list"></ul>
+      <p id="sidebar-empty" data-i18n="sidebar.empty"></p>
+    </aside>
+
+    <!-- ========================================================= Content -->
+    <section id="content">
+      <nav id="tabs">
+        <button data-tab="scripts" data-i18n="tab.scripts"></button>
+        <button data-tab="items" data-i18n="tab.items"></button>
+        <button data-tab="blocks" data-i18n="tab.blocks"></button>
+        <button data-tab="recipes" data-i18n="tab.recipes"></button>
+        <button data-tab="config" data-i18n="tab.config"></button>
+        <button data-tab="sounds" data-i18n="tab.sounds"></button>
+        <button data-tab="metadata" data-i18n="tab.metadata"></button>
+      </nav>
+
+      <!-- Skripte (Blockly) -->
+      <div id="tab-scripts" class="tab-panel">
+        <div id="script-toolbar">
+          <button id="script-new" data-i18n="script.new"></button>
+          <select id="script-select"></select>
+          <input id="script-trigger" type="text" data-i18n-placeholder="script.trigger">
+          <button id="script-delete" class="danger" data-i18n="common.delete"></button>
+        </div>
+        <div id="blockly-div"></div>
+      </div>
+
+      <!-- Items -->
+      <div id="tab-items" class="tab-panel">
+        <div class="list-header">
+          <button id="item-new" data-i18n="item.new"></button>
+        </div>
+        <ul id="item-list"></ul>
+        <div id="item-form"></div>
+      </div>
+
+      <!-- Blocks -->
+      <div id="tab-blocks" class="tab-panel">
+        <div class="list-header">
+          <button id="block-new" data-i18n="block.new"></button>
+        </div>
+        <ul id="block-list"></ul>
+        <div id="block-form"></div>
+      </div>
+
+      <!-- Rezepte -->
+      <div id="tab-recipes" class="tab-panel">
+        <div class="list-header">
+          <button id="recipe-new" data-i18n="recipe.new"></button>
+        </div>
+        <ul id="recipe-list"></ul>
+        <div id="recipe-form"></div>
+      </div>
+
+      <!-- Config -->
+      <div id="tab-config" class="tab-panel">
+        <div class="list-header">
+          <button id="config-new" data-i18n="config.add"></button>
+        </div>
+        <ul id="config-list"></ul>
+        <div id="config-form"></div>
+      </div>
+
+      <!-- Sounds -->
+      <div id="tab-sounds" class="tab-panel">
+        <div class="list-header">
+          <button id="sound-new" data-i18n="sound.new"></button>
+        </div>
+        <ul id="sound-list"></ul>
+        <div id="sound-form"></div>
+      </div>
+
+      <!-- Metadaten -->
+      <div id="tab-metadata" class="tab-panel">
+        <div id="metadata-form"></div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ========================================================= Probleme -->
+  <aside id="problems">
+    <h3 data-i18n="problems.title"></h3>
+    <ul id="problems-list"></ul>
+  </aside>
+
+  <!-- Toast -->
+  <div id="toast" hidden></div>
+
+  <!-- Credits -->
+  <div id="credits">
+    <span class="credit-made">made by <b>VictorWinner</b></span>
+    <a class="credit-link" href="https://modrinth.com/user/VictorWinner" title="Modrinth">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#1bd96a" d="M2.9 2.2 12 21.8l9.1-19.6h-4.6L12 12.1 7.5 2.2z"/></svg>
+      Modrinth
+    </a>
+    <a class="credit-link" href="https://discord.gg/r5u6jwpHJY" title="Discord">
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#5865f2" d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.2.5a18 18 0 0 1 4.6 2.3 15 15 0 0 0-13.6 0A18 18 0 0 1 10.8 3.5L10.6 3a19.8 19.8 0 0 0-4.9 1.5A20.4 20.4 0 0 0 2.2 18a20 20 0 0 0 6 3l.5-.7a13 13 0 0 1-2.3-1.1l.6-.4a14.2 14.2 0 0 0 12 0l.6.4a13 13 0 0 1-2.3 1.1l.5.7a20 20 0 0 0 6-3 20.4 20.4 0 0 0-3.5-13.6ZM8.7 15.3c-1.2 0-2.1-1.1-2.1-2.4s.9-2.4 2.1-2.4 2.2 1.1 2.1 2.4c0 1.3-.9 2.4-2.1 2.4Zm6.6 0c-1.2 0-2.1-1.1-2.1-2.4s.9-2.4 2.1-2.4 2.2 1.1 2.1 2.4c0 1.3-.9 2.4-2.1 2.4Z"/></svg>
+      Discord
+    </a>
+  </div>
+
+  <!-- Modal-Dialog (Confirm/Prompt) -->
+  <div id="app-modal" class="modal-overlay" hidden>
+    <div class="modal">
+      <p id="app-modal-text"></p>
+      <input id="app-modal-input" hidden>
+      <div class="modal-buttons">
+        <button id="app-modal-ok" class="primary" data-i18n="common.ok"></button>
+        <button id="app-modal-cancel" data-i18n="common.cancel"></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Über-Dialog -->
+  <div id="about-modal" class="modal-overlay" hidden>
+    <div class="modal">
+      <h2>Legkora Studio</h2>
+      <p id="about-version"></p>
+      <p class="form-hint" data-i18n="about.runtime"></p>
+      <p>© VictorWinner – <a class="credit-link" href="https://modrinth.com/user/VictorWinner">Modrinth</a> · <a class="credit-link" href="https://discord.gg/r5u6jwpHJY">Discord</a></p>
+      <p id="about-paths"></p>
+      <button id="about-close" class="primary" data-i18n="common.close"></button>
+    </div>
+  </div>
+
+  <script src="../../node_modules/blockly/blockly.min.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/pixel-editor.js"></script>
+  <script src="js/blocks.js"></script>
+  <script src="js/walker.js"></script>
+  <script src="js/validator.js"></script>
+  <script src="js/forms.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

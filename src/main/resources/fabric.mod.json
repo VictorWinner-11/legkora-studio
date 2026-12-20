@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "legkora",
+  "version": "${version}",
+  "name": "Legkora",
+  "description": "Visual mod builder – runs .legkora files at runtime. Create items, blocks, recipes and event scripts without writing Java code.",
+  "authors": ["VictorWinner"],
+  "contact": {
+    "homepage": "https://modrinth.com/user/VictorWinner",
+    "sources": "https://github.com/VictorWinner/legkora-loader",
+    "issues": "https://github.com/VictorWinner/legkora-loader/issues"
+  },
+  "license": "MIT",
+  "icon": "assets/legkora/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["de.legkora.loader.LegkoraMod"],
+    "client": ["de.legkora.loader.LegkoraClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "fabric-api": ">=0.169.4+26.4",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "cloth-config": ">=26.4.173"
+  }
+}

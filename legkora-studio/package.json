@@ -1,0 +1,83 @@
+{
+  "name": "legkora-studio",
+  "version": "1.0.0",
+  "description": "Legkora Studio – visueller Mod-Baukasten für Legkora",
+  "main": "src/main.js",
+  "author": "VictorWinner",
+  "license": "MIT",
+  "homepage": "https://modrinth.com/user/VictorWinner",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/VictorWinner/legkora-studio.git"
+  },
+  "bugs": {
+    "url": "https://github.com/VictorWinner/legkora-studio/issues"
+  },
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.0.0"
+  },
+  "dependencies": {
+    "blockly": "^11.0.0",
+    "electron-updater": "^6.3.0",
+    "ffmpeg-static": "^5.3.0"
+  },
+  "build": {
+    "appId": "de.legkora.studio",
+    "productName": "Legkora Studio",
+    "directories": {
+      "output": "build",
+      "buildResources": "build-resources"
+    },
+    "asarUnpack": [
+      "node_modules/ffmpeg-static/**"
+    ],
+    "files": [
+      "src/**/*",
+      "assets/**/*",
+      "extensions/**/*"
+    ],
+    "publish": [
+      {
+        "provider": "github",
+        "owner": "VictorWinner",
+        "repo": "legkora-studio"
+      }
+    ],
+    "fileAssociations": [
+      {
+        "ext": "legkora",
+        "name": "Legkora Project",
+        "description": "Legkora Studio project file",
+        "role": "Editor",
+        "icon": "assets/legkora-file.ico"
+      }
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "assets/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Legkora Studio",
+      "deleteAppDataOnUninstall": false,
+      "artifactName": "Legkora Studio-Setup-${version}.exe",
+      "include": "build-resources/installer.nsh"
+    }
+  }
+}
