@@ -1,7 +1,7 @@
 # Legkora
 
-I built Legkora because I want custom items, blocks and scripts in Minecraft
-without knowing Java.
+I built Legkora so that making mods in Minecraft is easy and accessible,
+even if you cannot code in Java.
 
 ## Downloads
 
